@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dq5nmkx6ghyma"]
+
+[ext_resource type="Script" uid="uid://kthdwok1jsj0" path="res://Scenes/Switch/SwitchPuzzleManager.cs" id="1_x26wt"]
+
+[node name="SwitchPuzzleManager" type="Marker2D"]
+gizmo_extents = 30.0
+script = ExtResource("1_x26wt")

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dndjy5xr2341g"]
+
+[ext_resource type="Script" uid="uid://b0wfqsl1iv4il" path="res://Scenes/SceneEntrance/SceneEntrance.cs" id="1_6rkgu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oi8ly"]
+size = Vector2(15, 11)
+
+[node name="SceneEntrance" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_6rkgu")
+_nextScene = "res://Scenes/DungeonScene/dungeon_scene.tscn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_oi8ly")
+
+[connection signal="body_entered" from="." to="." method="_OnBodyEntered"]
+[connection signal="body_exited" from="." to="." method="_OnBodyExited"]
